@@ -1,4 +1,4 @@
-###Charlie and the Slaughter Factory Welcome to the 306project2 wiki of Teven Studios!
+(###Charlie and the Slaughter Factory Welcome to the 306project2 wiki of Teven Studios!)
 
 This repository contains all of the work on our game - Charlie and the slaughter factory.
 
